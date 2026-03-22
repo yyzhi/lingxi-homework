@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>灵犀AI助手</title>
+    <link rel="stylesheet" href="./css/index.css">
+    <!-- Markdown渲染 + 代码高亮 -->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/highlight.js@11/lib/highlight.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11/styles/atom-one-dark.min.css">
+</head>
+<body class="dark">
+    <div class="container">
+        <!-- 欢迎区 -->
+        <div id="welcome-section" class="welcome-section">
+            <h1 class="title">嗨，我是灵犀</h1>
+            <p class="subtitle">我能帮你什么吗？</p>
+            <div class="quick-cards">
+                <div class="card" data-question="我是一名前端开发初学者，如何提升相关技能？">
+                    <p>我是一名前端开发初学者，如何提升相关技能？</p>
+                    <div class="card-icon code-icon">🪄</div>
+                </div>
+                <div class="card" data-question="有哪些平价又新颖的生日礼物适合送朋友。">
+                    <p>有哪些平价又新颖的生日礼物适合送朋友。</p>
+                    <div class="card-icon idea-icon">💡</div>
+                </div>
+                <div class="card" data-question="准备在家里办一个大型家庭聚会，帮我计划。">
+                    <p>准备在家里办一个大型家庭聚会，帮我计划。</p>
+                    <div class="card-icon plan-icon">🎯</div>
+                </div>
+                <div class="card" data-question="带小朋友去野餐，有什么好玩的活动建议吗？">
+                    <p>带小朋友去野餐，有什么好玩的活动建议吗？</p>
+                    <div class="card-icon play-icon">🔧</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 对话区 -->
+        <div id="chat-container" class="chat-container"></div>
+
+        <!-- 图片预览区 -->
+        <div id="image-preview" class="image-preview hidden"></div>
+
+        <!-- 底部输入区（替换为textarea） -->
+        <div class="input-area">
+            <div class="input-wrapper">
+                <!-- 把input改为textarea，支持多行输入 -->
+                <textarea id="user-input" placeholder="有问题尽管问我（支持图片解析）" rows="1"></textarea>
+                <input type="file" id="image-upload" accept="image/*" class="hidden" />
+                <button id="upload-btn" class="icon-btn" title="上传图片">📎</button>
+                <button id="send-btn" class="send-btn" disabled>↑</button>
+            </div>
+            <div class="action-buttons">
+                <button id="theme-toggle" class="icon-btn" title="切换主题">☀️</button>
+                <button id="clear-btn" class="icon-btn" title="清空对话">🗑️</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/index.js"></script>
+</body>
+</html>
